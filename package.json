@@ -22,7 +22,7 @@
 		"chai": "^6.3.0",
 		"typescript": "^7.1.2",
 		"vitest": "~3.2.7",
-		"wrangler": "^4.176.2"
+		"wrangler": "^4.177.0"
 	},
 	"dependencies": {
 		"@hono/valibot-validator": "^0.6.3",
